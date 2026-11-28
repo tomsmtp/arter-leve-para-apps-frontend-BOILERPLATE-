@@ -1,0 +1,25 @@
+{
+  "name": "preact-frontend-boilerplate",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Boilerplate frontend leve com Preact, DaisyUI, Signals, router e Bugsink",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.11.4",
+    "@sentry/browser": "^11.20.0",
+    "preact": "^11.2.0",
+    "preact-router": "^4.1.2"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "daisyui": "^5.8.3",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
+  }
+}
