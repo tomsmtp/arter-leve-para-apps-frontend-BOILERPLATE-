@@ -10,6 +10,7 @@ Starter leve para apps frontend **sem o peso do React**.
 - [preact-router](https://github.com/preactjs/preact-router)
 - [Bugsink](https://www.bugsink.com/) via `@sentry/browser`
 - Client HTTP em `src/api`
+- Three.js
 
 ## Começar
 
